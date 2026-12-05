@@ -1,5 +1,7 @@
 # master-data-matcher-js
 
+[![ci](https://github.com/andrew-myers-collab/master-data-matcher-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/master-data-matcher-js/actions/workflows/ci.yml)
+
 JavaScript (Node 22, no dependencies) port of `master-data-matcher`, a Python tool. Two customer or item lists often describe the same real entities with different spelling, address format, and phone format. An ERP migration or a master data cleanup must find these pairs before it can merge them. This tool normalizes both lists, finds candidate pairs with blocking, scores each pair from 0 to 100, sorts each pair into AUTO match, REVIEW, or NONMATCH, and writes a merge plan with survivorship rules. It can also find duplicates inside one list. The port keeps the rules, rule IDs, rounding, exit codes, and CSV and JSON output of the original, so a reader can compare the two implementations.
 
 ## Quick start
