@@ -1,0 +1,5 @@
+node_modules/
+demo_out/
+out/
+.DS_Store
+Thumbs.db

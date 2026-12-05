@@ -1,0 +1,23 @@
+{
+  "auto": 81,
+  "blocks_skipped": 1,
+  "candidates": 842,
+  "clusters": 81,
+  "inputs": {
+    "a": "input/a.csv",
+    "b": "input/b.csv"
+  },
+  "kind": "customer",
+  "mode": "two-list",
+  "n_a": 266,
+  "n_b": 230,
+  "nonmatch": 681,
+  "reduction_ratio": 0.986237,
+  "review": 80,
+  "scored_pairs": 163,
+  "thresholds": {
+    "auto": 88.5,
+    "max_block_pairs": 40,
+    "review": 60.0
+  }
+}

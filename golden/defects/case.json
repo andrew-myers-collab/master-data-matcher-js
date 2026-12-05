@@ -1,0 +1,36 @@
+{
+ "steps": [
+  [
+   "match",
+   "--a",
+   "input/a.csv",
+   "--b",
+   "input/b.csv",
+   "--kind",
+   "customer",
+   "--out",
+   "out"
+  ],
+  [
+   "evaluate",
+   "--out",
+   "out",
+   "--truth",
+   "input/truth.csv"
+  ],
+  [
+   "resolve",
+   "--out",
+   "out",
+   "--decisions",
+   "input/decisions.csv"
+  ],
+  [
+   "evaluate",
+   "--out",
+   "out",
+   "--truth",
+   "input/truth.csv"
+  ]
+ ]
+}

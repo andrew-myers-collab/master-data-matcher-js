@@ -1,0 +1,28 @@
+{
+ "steps": [
+  [
+   "match",
+   "--a",
+   "input/a.csv",
+   "--b",
+   "input/b.csv",
+   "--kind",
+   "customer",
+   "--out",
+   "out",
+   "--country",
+   "ca",
+   "--allow-shared-ids",
+   "--dotted-suffix",
+   "--blank-city",
+   "exclude"
+  ],
+  [
+   "evaluate",
+   "--out",
+   "out",
+   "--truth",
+   "input/truth.csv"
+  ]
+ ]
+}

@@ -1,0 +1,231 @@
+id,name,address1,city,state,postal,phone,email,tax_id,created
+B-0001,Elmstone Dental Products Ltd.,6408 West Hickory Highway,Amberport,NY,38115,(271) 555-0182,,70-2962139,2025-11-01
+B-0002,lumenor hearing group co.,5756 Market Ct,Birchford,OH,85466-5006,+1 962 555 0115,,15-5695339,2023-09-10
+B-0003,Driftwood Hearing & Sons,3077 Chestnut Pkwy,Birchvale,IL,13583,639.555.0141,,,2023-03-20
+B-0004,"Hollowmere Hearing Manufacturing, Incorporated",416 East Lake Drive,Embermont,OH,11782,459-555-0172,orders@brightwater.example,18-4519592,2024-11-10
+B-0005,BLUEFIN DENTAL PARTNERS COMPANY,5421 E Sycamore Ave,Lanternbrook,NY,14220,694-555-0158,,,2023-09-01
+B-0006,Elmstone Hearing Partners Corp.,9768 East Elm Court Suite 380,Copperhaven,TX,86392,533.555.0118,orders@elmstone.example,25-0816898,2024-02-16
+B-0007,"Maplecrest Veterinary Services, Inc.",7666 Birch Drive,Hazelhaven,MN,79602,683.555.0111,orders@maplecrest.example,,2023-01-10
+B-0008,"Maplecrest  Surgical  Manufacturing,  Incorporated",8983 South Cedar Highway,Ivorymont,WA,76618,+1 738 555 0166,,,2025-08-14
+B-0009,Willowby Clinical Supply LLC,3717 S Quartz Hwy,Glenmont,NY,47876,644-555-0109,,,2024-03-10
+B-0010,Northwind Medical International LLC,2230 East Elm Highway,Frostford,PA,36639-7620,+1 278 555 0115,,40-5952067,2023-08-21
+B-0011,Quarrystone Orthodontic Solutions Corp.,3156 East Cedar Street Suite 110,Birchport,CA,55368-5802,+1 980 555 0118,,,2025-04-11
+B-0012,Kingsbrook Clinical Associates LLC,5583 Oak Rd Ste 430,Coppermont,IL,25508-5380,+1 507 555 0116,,,2025-06-16
+B-0013,Foxglove Imaging International Ltd.,5249 W Elm Pkwy,Ivorybrook,TX,51085-4784,+1 320 555 0185,,,2023-08-19
+B-0014,"Cedarline Optical Assoc, Incorporated",2107 Hawthorn Pkwy,Emberport,CO,81365-7324,+1 544 555 0197,orders@cedarline.example,,2023-06-14
+B-0015,Oakhollow Clinical Solutions Co.,2873 Valley Rd,Lanternford,MN,24576-0633,(000) 000-0000,,,2023-12-06
+B-0016,Quairyslone Clinical Associates Ltd.,7886 W Hawthorn Blvd,Coppermont,CA,72261-2504,317.555.0150,,,2023-03-10
+B-0017,Ironleaf Optical & Sons,1893 S Birch St Ste 230,Birchmont,CO,20155,2085550128,,,2024-11-13
+B-0018,Oakhollow Orthodontic Group Ltd.,1650 S Beacon Ct,Frostvale,OH,25024-7071,+1 779 555 0125,,,2024-03-27
+B-0019,Zenith Optical Associates LLC,8917 Hickory St,Hazelmont,IL,91691,376.555.0170,orders@maplecrest.example,35-4402192,2023-03-28
+B-0020,cedarline dental international,9442 North Spruce Road,Lanternbrook,NY,89512-9203,(470) 555-0197,,,2023-05-24
+B-0021,Elmstone Clinical Solutions Company,8020 S Spruce Pkwy,Lanternford,MN,31770-7807,555-0000,orders@elmstone.example,,2025-10-23
+B-0022,Granite Surgical Group LLC,239 W Hawthorn Ln,Copperport,CO,80517,(707) 555-0174,orders@granite.example,,2024-11-02
+B-0023,Redfern Optical and Sons Company,6299 Oak Highway,Jadebrook,CA,57606-2839,4075550144,,84-5275962,2025-10-11
+B-0024,Northwind Surgical Svcs,4774 Mill St,Ivoryhaven,NY,30074,8425550139,orders@northwind.example,,2024-05-22
+B-0025,Ironleaf Surgical Associates,8814 Oak Highway Suite 520,Frostford,PA,36716-2788,344.555.0163,orders@umberly.example,,2024-04-03
+B-0026,Bluefin Optical International LLC,9520 S Ridge Rd,Emberhaven,GA,43166,+1 465 555 0152,,,2025-02-08
+B-0027,"Hollowmere Medical Manufacturing, Incorporated",7180 N Prairie Ln,Ivoryhaven,TX,24501,(565) 555-0120,orders@hollowmere.example,16-7596610,2023-01-16
+B-0028,BLUEFIN IMAGING GROUP LLC,7295 E Lake Rd,Ambermont,PA,66558,(806) 555-0108,orders@bluefin.example,,2023-07-05
+B-0029,Umberly Medical Manufacturing Ltd.,2919 East Tamarack Road Suite 730,Kettlehaven,CA,83265-9866,481-555-0104,,,2024-04-24
+B-0030,Granite Surgical Products Company,2779 W Beacon Pkwy,Embervale,CO,19489-3522,(780) 555-0121,,,2023-07-25
+B-0031,Northwind Orthodontic Lab and Supply Company,830 E Hickory Ln,Frostbrook,MN,79767-4790,826.555.0172,orders@silverline.example,64-6771948,2025-08-22
+B-0032,Umberly Medical and Sons Ltd.,4846 Birch Lane Suite 840,Lanternmont,PA,82705,508-555-0146,orders@yarrowfield.example,,2025-09-09
+B-0033,Hollowmere  Orthodontic  Solutions  Corp.,3666 West Summit Parkway,Coppervale,WA,68497,6605550189,orders@hollowmere.example,96-1954910,2025-03-14
+B-0034,Granite Dental and Sons Company,6834 West Linden Highway,Lanternport,CA,14297,4195550150,orders@cobalt.example,36-4564607,2025-09-24
+B-0035,Dovetail Dental Services Company,9870 West Maple Highway,Kettleport,CO,14743,+1 603 555 0107,orders@dovetail.example,,2023-12-21
+B-0036,Lumenor Dental Associates Co.,7541 West Cedar Highway,Duskport,WA,29602,+1 319 555 0101,orders@lumenor.example,86-8672567,2023-09-06
+B-0037,Yarrowfield Optical Solutions LLC,3226 West Aspen Parkway,Glenmont,CA,78422-1183,9895550190,orders@yarrowfield.example,,2023-03-10
+B-0038,Pinecone Veterinary and Sons Co.,660 Poplar Lane,Copperford,TX,53929,6865550134,,84-8311447,2023-07-09
+B-0039,"Lameor Imaging Group, Incorporated",4993 N Linden Hwy,Lanternford,OH,22477-8720,(628) 555-0182,,68-9489776,2025-01-24
+B-0040,Larkspur  Wellness  Products,6004 South Cedar Court,Lanternvale,GA,69950-8270,(257) 555-0115,orders@larkspur.example,,2023-02-27
+B-0041,Harborview Imaging International,2891 W Market Rd,Amberbrook,MN,26570-7307,8395550176,orders@harborview.example,,2023-09-25
+B-0042,Northwind Surgacal and Sons Corp.,6235 Linden Avenue,Hazelport,IL,97853-2141,618.555.0189,,,2024-10-12
+B-0043,Northwind Veterinary Solutions LLC,8281 W Hawthorn Dr,Kettleport,OH,37809,(587) 555-0175,,,2025-11-03
+B-0044,Fernwood Orthodontic Solutions Ltd.,95 East Magnolia Lane,Birchbrook,CA,46100,723.555.0197,orders@fernwood.example,,2025-02-05
+B-0045,Cobalt Dental Manufacturing,1962 South Valley Road Suite 90,Glenford,WA,90940,202.555.0179,,,2025-05-07
+B-0046,Elmstone Dental Lab and Supply LLC,1745 S Elm St,Emberport,TX,56693-0495,255-555-0190,,45-1599558,2023-02-07
+B-0047,Bluefin Surgical Lab and Supply LLC,6727 Beacon Parkway Suite 540,Ivoryford,WA,22524-6476,+1 364 555 0140,,,2025-10-07
+B-0048,bluefin orthodontic manufacturing llc,3782 S Poplar Dr Ste 300,Kettlemont,CA,91178-8953,+1 570 555 0132,orders@bluefin.example,,2024-07-13
+B-0049,"Brightwater Wellness Manufacturing, Inc.",854 E Maple Pkwy Ste 380,Jadehaven,NY,87742,8905550126,,48-7834872,2023-10-05
+B-0050,Acme Wellness Manufacturing Company,1158 Beacon Highway,Birchhaven,CA,66919-9897,689-555-0190,,63-1351322,2024-12-27
+B-0051,Bluefin Clinical International,4888 East Prairie Lane Suite 110,Ivoryhaven,OH,30610,+1 250 555 0125,,21-2844260,2023-07-12
+B-0052,"Elmstone Dental Group, Inc.",4035 E Orchard Ave Ste 110,Emberbrook,NY,27471-8906,690.555.0102,,38-4282995,2024-10-24
+B-0053,Cobalt Medical Supply LLC,5456 West Lake Road,Coppervale,TX,50391-6462,988.555.0110,,,2024-09-05
+B-0054,Hollowmere Orthodontic Distribution LLC,9280 North Meadow Lane Suite 500,Duskmont,CA,77937,514.555.0197,orders@zenith.example,,2024-03-16
+B-0055,Zenith Clinical and Sons Company,2847 Magnolia St Ste 200,Glenmont,MN,50181,(291) 555-0147,,30-7491879,2023-06-22
+B-0056,Acme Wllness International LLC,2539 West Poplar Road,Hazelford,IL,25832-6997,+1 294 555 0156,orders@acme.example,23-5371758,2024-10-21
+B-0057,"Cedarline Surgical Mfg, Inc.",1177 Linden Ct,Jadebrook,MN,38342,+1 559 555 0117,orders@cedarline.example,,2024-04-13
+B-0058,Hollowmere Hearing Services Ltd.,850 W Orchard Ave Ste 860,Glenhaven,PA,69457-2269,953-555-0142,orders@elmstone.example,,2025-04-04
+B-0059,Oakhollow Medical and Sons,1791 East Mill Highway,Lanternhaven,CO,70790,+1 318 555 0197,,,2023-03-05
+B-0060,Brightwater Hearing Partnres Ltd.,8336 E Laurel Ave,Copperbrook,GA,10529-9810,+1 491 555 0115,orders@brightwater.example,,2025-06-16
+B-0061,Elmstone Hearing Intl Company,5209 W Cedar Hwy,Glenvale,NY,94323,531-555-0193,orders@elmstone.example,,2023-06-04
+B-0062,"Elmstone Optical Manufacturing, Incorporated",6933 W Meadow Ave Ste 880,Coppermont,GA,78414,869.555.0161,,,2024-11-20
+B-0063,Orchardine Hearing Partners,2345 N Mill Rd Ste 150,Copperport,TX,16159-0335,625-555-0198,orders@orchardine.example,,2025-07-10
+B-0064,"Juniper Veterinary Services, Inc.",5511 West Prairie Court,Ivorymont,GA,14577-0291,910.555.0176,,15-4536505,2024-11-21
+B-0065,"Cedarline Hearing Lab & Supply, Inc.",3374 E Birch Rd,Hazelford,TX,56454-2414,4445550193,orders@cedarline.example,,2025-07-09
+B-0066,Fernwood Wellness Partners Ltd.,3264 West Mill Parkway,Hazelvale,CA,87369,(301) 555-0158,,65-6092232,2023-06-23
+B-0067,Zenith Optical Partners Ltd.,2837 S Magnolia Ave,Emberport,WA,15441,944.555.0147,orders@zenith.example,,2025-06-17
+B-0068,"Ashgrove Surgical Products, Inc.",7028 North Valley Drive,Kettlemont,TX,98531,(858) 555-0182,orders@ashgrove.example,35-8322063,2025-08-05
+B-0069,Zenth Surgical Manufacturing Company,1557 West Orchard Street,Duskmont,MN,57896,+1 893 555 0116,,,2025-09-12
+B-0070,FERNWOOD IMAGING INTERNATIONAL CO.,6638 South Elm Road Suite 290,Kettlebrook,OH,30486-0062,451.555.0129,,96-0347355,2024-11-03
+B-0071,Juniper Imaging Services Corp.,995 South Sycamore Drive,Birchport,PA,73231,917-555-0185,,16-2037436,2023-04-19
+B-0072,"larkspur dental products, incorporated",7085 South Summit Parkway,Copperbrook,WA,77980,594.555.0156,,,2025-11-18
+B-0073,"Quarrystone Orthodontic Services, Inc.",5684 South Spruce Court,Jademont,CA,83787-9905,(622) 555-0153,,70-8935279,2024-10-18
+B-0074,Bluefin Dental Group Company,2123 Cedar Ave,Duskport,CO,27150-6104,3535550148,,,2025-08-16
+B-0075,Maplecrest Dental Servces Ltd.,3602 Poplar Drive,Lanternbrook,GA,36671,686-555-0160,,83-2417139,2024-07-06
+B-0076,Goldcrest Dental International Company,198 N Orchard Blvd,Duskhaven,CA,44116-0850,8565550121,,,2024-03-26
+B-0077,"TIDEWATER WELLNESS DISTRIBUTION, INC.",8792 Harbor Hwy Ste 100,Duskmont,OH,73148,767-555-0111,orders@tidewater.example,,2025-04-01
+B-0078,"Pinecone Medical Supply, Incorporated",3679 North Hickory Parkway,Kettlemont,NY,27032,500.555.0170,orders@pinecone.example,,2023-04-15
+B-0079,Brightwater Optical Lab and Suplyp,9240 Linden Highway,Glenport,TX,50918,821-555-0113,,,2025-10-22
+B-0080,Yarrowfield Dental Services Ltd.,6743 E Tamarack Pkwy Ste 250,Amberford,PA,17682-6306,720.555.0167,orders@yarrowfield.example,,2023-02-14
+B-0081,Pinecone Imaging Svcs Ltd.,1328 W Tamarack Ln,Glenbrook,WA,84947,(430) 555-0157,orders@pinecone.example,,2023-02-01
+B-0082,Foxglove Optical Partners Co.,7295 Elm St,Frosthaven,TX,55730,210-555-0121,orders@foxglove.example,24-1075245,2023-05-27
+B-0083,Ironleaf Clinical Services Corp.,8773 Alder Ave Ste 350,Glenmont,CO,71625-6823,668.555.0123,,,2024-10-21
+B-0084,Nettlefield Optclal Solutions Company,7223 Poplar Pkwy,Kettlemont,PA,19823,+1 827 555 0150,orders@nettlefield.example,51-5249176,2025-05-14
+B-0085,"KINGSBROOK ORTHODONTIC MANUFACTURING, INCORPORATED",3276 Orchard Parkway,Jadevale,OH,96639,8525550178,,,2024-08-11
+B-0086,FERNWOOD HEARING SERVICES CORP.,9540 East Spruce Boulevard,Duskford,TX,71284,+1 573 555 0100,,,2025-05-08
+B-0087,redfern hearing and sons llc,4981 Willow Ct,Frostvale,CO,30904-1544,282-555-0168,,,2025-01-13
+B-0088,"Drifwtood Dental and Sons, Inc.",9129 South Linden Lane Suite 30,Coppervale,CA,13791,554.555.0102,orders@driftwood.example,40-9660746,2024-11-15
+B-0089,Kestrel Hearing Solutions LLC,8833 South Sycamore Court,Jadeford,WA,80912-8860,(771) 555-0169,orders@kingsbrook.example,96-8114612,2024-03-15
+B-0090,"Elmstone Dental Distribution, Incorporated",7177 North Hickory Lane,Glenmont,PA,67561-2696,+1 456 555 0168,,64-5363055,2024-08-23
+B-0091,Lumoer Optical Associates,797 Linden Parkway,Hazelford,CO,94315,3165550175,orders@lumenor.example,43-0006645,2025-03-21
+B-0092,Juniper  Wellness  Partners  Co.,3688 W Oak Blvd,Glenmont,CO,48687,8955550121,,,2024-03-26
+B-0093,"Cedarline Wellness Products, Inc.",7081 E Tamarack Rd Ste 50,Emberport,CO,27703,555-0000,,,2024-08-11
+B-0094,Brightwater Surgical & Sons Corp.,5079 W Mill Pkwy,Ivorymont,GA,41256,(461) 555-0107,orders@brightwater.example,,2025-10-19
+B-0095,Umberly Dental Lab and Supply Corp.,8459 North Poplar Parkway,Emberport,WA,39464,9585550109,orders@umberly.example,,2024-04-02
+B-0096,Brightwater Orthodontic and Sons Ltd.,8405 Maple Avenue,Ambermont,OH,81895,+1 815 555 0170,orders@brightwater.example,,2023-02-20
+B-0097,Lumenor Wllness and Sons Co.,2552 S Meadow St,Hazelmont,TX,28992,736-555-0151,,,2024-05-13
+B-0098,Elmstone Surgical Services,574 East Linden Street,Duskmont,GA,45360,(217) 555-0138,orders@elmstone.example,78-1813867,2025-08-13
+B-0099,Dovetail Clinical Partners Company,3619 S Elm Dr Ste 270,Lanternhaven,OH,69516-3446,229-555-0143,,,2023-11-01
+B-0100,"Dovetail Clinill Services, Inc.",5901 S Prairie St,Ivoryvale,NY,75513-4957,6355550170,,,2024-05-13
+B-0101,Moonridge Medical Solutions LLC,3805 East Beacon Court Suite 760,Glenport,CO,89466,807-555-0175,orders@fernwood.example,,2024-07-18
+B-0102,PINECONE VETERINARY DISTRIBUTION LLC,8045 E Ridge Blvd,Amberford,MN,41452-7789,(571) 555-0161,,,2023-10-08
+B-0103,Hollowmere Dental & Sons Company,596 Market Dr,Jademont,OH,86763,2935550107,orders@hollowmere.example,,2025-10-05
+B-0104,Ironleaf Medical Group Company,1521 Tamarack Street,Duskbrook,WA,38076-6748,870-555-0129,,40-5352512,2024-01-19
+B-0105,Ironleaf Orthodontic International Co.,7361 S Magnolia Dr,Copperbrook,OH,37695-4935,(906) 555-0138,orders@ironleaf.example,41-9650088,2023-01-09
+B-0106,Bluefin Imaging Associates Ltd.,573 South Birch Avenue,Birchhaven,PA,85438-0353,8815550157,,,2023-05-15
+B-0107,"Silverline Imaging Group, Incorporated",3623 W Magnolia Ave,Jademont,WA,33363-8960,856.555.0180,,,2025-12-05
+B-0108,Acme Clinical Partners Ltd.,9416 Elm Parkway,Birchvale,TX,99385,(615) 555-0152,,37-0515153,2024-11-25
+B-0109,"Umberly Medical Services, Inc.",6 Birch Ave,Birchport,WA,65588,+1 546 555 0124,orders@umberly.example,75-5767721,2023-08-05
+B-0110,Moonridge Clinical Assoc Co.,3933 N Hawthorn Dr Ste 220,Hazelvale,PA,17923-0603,(000) 000-0000,,,2025-11-07
+B-0111,"Willowby Surgical Services, Inc.",5976 Prairie Street,Hazelhaven,CO,10589,(346) 555-0118,orders@willowby.example,,2023-02-22
+B-0112,Zenith Orthodontic Partners Company,8229 Birch St Ste 870,Duskmont,CA,69183-5090,+1 542 555 0192,,,2024-09-05
+B-0113,Foxglove Imaging Lab & Supply Ltd.,4978 Elm Rd,Emberport,CO,65055-1253,958.555.0166,,,2023-03-28
+B-0114,Silverline Optical and Sons LLC,5008 N Cedar Dr,Amberhaven,IL,23261-5286,+1 516 555 0174,,,2023-12-08
+B-0115,Nettlefield Orthodontic Intl,3969 Sycamore Ln,Glenhaven,GA,83172-3468,(283) 555-0138,orders@nettlefield.example,,2023-11-03
+B-0116,Hollowmere Surgical Distribution,4851 W Mill Rd,Jadevale,MN,51730-4049,9505550183,orders@hollowmere.example,,2023-12-16
+B-0117,"Kingsbrook Dental Dist, Incorporated",3657 S Hickory Rd Ste 50,Birchhaven,OH,84192-1393,(000) 000-0000,,,2024-08-28
+B-0118,Granite Imaging Products Corp.,3559 West Lake Highway,Duskford,IL,26931-9400,6015550154,orders@granite.example,45-4380943,2023-06-01
+B-0119,"Maplecrest Clinical Distribution, Incorporated",951 East Laurel Parkway,Lanternvale,TX,15820-1826,(308) 555-0126,orders@maplecrest.example,,2025-02-05
+B-0120,Fernwood Wellness International LLC,6355 West Oak Parkway,Copperhaven,NY,33160,3745550100,,47-3155131,2023-05-28
+B-0121,Zenith Dental Group Co.,6419 Valley Highway,Ivorybrook,OH,69579-2958,678-555-0129,,55-6936703,2024-09-27
+B-0122,"Cedarline Clinical Group, Inc.",641 East Poplar Drive,Ambermont,TX,88328-8779,782-555-0188,orders@cedarline.example,,2024-06-11
+B-0123,Dovetail Orthodontic Solutions Ltd.,7549 Ridge Lane,Hazelbrook,CA,29344,7705550107,orders@dovetail.example,,2024-04-05
+B-0124,Harborview Clinical Associates Company,7841 E Orchard Rd,Duskport,PA,80928,+1 409 555 0172,orders@driftwood.example,28-3437132,2023-04-12
+B-0125,Tidesater Wellness Group Company,7576 Elm Road Suite 90,Lanternbrook,GA,82531-9009,(871) 555-0166,orders@tidewater.example,,2024-01-21
+B-0126,Dovetail Wullnuss Services,4427 South Quartz Drive,Frostford,IL,97033,807.555.0138,orders@dovetail.example,,2024-11-25
+B-0127,"Fernwood Imaging and Sons, Inc.",2842 Beacon Dr,Ivoryford,OH,65202-9886,758-555-0184,orders@fernwood.example,85-6886413,2023-01-12
+B-0128,Cobalt Veterinary Products Ltd.,6059 Maple Ave Ste 250,Duskvale,CO,14405-4479,285-555-0168,,,2025-03-18
+B-0129,elmstone imaging supply,3391 Harbor Highway Suite 180,Hazelport,TX,87713,229-555-0146,orders@elmstone.example,,2023-11-03
+B-0130,Tidewater Dental Associates LLC,7647 North Valley Drive,Glenford,PA,77223-5979,908.555.0157,orders@indigo.example,54-0481700,2023-07-19
+B-0131,goldcrest clinical products llc,9650 S Chestnut Rd,Hazelford,CO,36030,+1 220 555 0199,,,2024-07-27
+B-0132,Redfern Orthodontic Svcs Company,2166 Hickory Dr Ste 70,Glenbrook,MN,26573-8229,+1 770 555 0143,orders@redfern.example,,2025-04-05
+B-0133,Nettlefield Hearing Lab and Supply Corp.,7926 South Cedar Drive,Amberport,GA,26773-2800,(314) 555-0135,,69-5978230,2024-03-15
+B-0134,"Driftwood Veterinary Group, Incorporated",6281 S Poplar Rd,Duskport,IL,10649-7346,527-555-0129,orders@driftwood.example,,2023-06-05
+B-0135,foxglove orthodontic associates co.,6781 N Tamarack Ln,Ivoryport,OH,70735-0485,(824) 555-0179,,,2023-09-16
+B-0136,Ashgrove Optical Supply Ltd.,3439 West Elm Drive,Hazelhaven,OH,66630-4751,(662) 555-0171,,,2025-03-19
+B-0137,Granite Hearing Parnetrs Company,9231 North Prairie Street,Emberhaven,TX,27622,+1 267 555 0117,,,2025-12-24
+B-0138,Indigo Dental Services Co.,1312 Harbor Lane,Glenbrook,NY,51286-4723,5125550170,,61-0933350,2025-09-05
+B-0139,"Larkspur Medical International, Inc.",9208 Tamarack Court,Copperport,NY,98574-2132,(564) 555-0147,orders@larkspur.example,54-1979356,2024-09-10
+B-0140,Fuenwood Veterinary International Corp.,2133 West Mill Highway,Coppervale,MN,80319,8325550160,orders@fernwood.example,70-5062790,2025-08-15
+B-0141,driftwood surgical distribution inc.,1484 W Tamarack St Ste 280,Lanternport,TX,61333-8379,506-555-0121,,,2024-01-18
+B-0142,"Hollowmere Orthodontic Manufacturing, Inc.",7336 Willow St Ste 110,Emberhaven,IL,62444-9207,8945550133,,,2025-11-04
+B-0143,"Elmstone Wellness Lab and Supply, Incorporated",9158 E Cedar Hwy,Kettleford,MN,55835,7085550191,,,2023-06-08
+B-0144,Harborview Hearing Mnufacturing Co.,8963 Mill Rd Ste 50,Duskmont,CO,87537,670-555-0103,orders@harborview.example,,2024-03-14
+B-0145,"Maplecrest Veterinary Partners, Inc.",625 Lake Dr,Frostford,CO,75323,+1 739 555 0190,,,2025-01-24
+B-0146,Quarrystone Dental Associates Ltd.,7941 South Hickory Court,Copperhaven,NY,25043,+1 457 555 0130,orders@oakhollow.example,11-6696392,2023-02-27
+B-0147,"IRONLEAF CLINICAL SOLUTIONS, INCORPORATED",7715 Poplar Hwy,Kettlevale,TX,47149,+1 809 555 0132,,,2025-08-06
+B-0148,zenith dental services ltd.,3735 West Hickory Boulevard,Kettlevale,TX,78620-2818,683.555.0178,,,2025-04-10
+B-0149,"goldcrest wellness and sons, incorporated",2233 Hickory Boulevard,Lanternvale,IL,63740,(950) 555-0195,,72-0796644,2024-01-21
+B-0150,Foxglove Medical Lab and Supply,8818 East Chestnut Lane Suite 30,Ambervale,PA,30871,596.555.0183,orders@foxglove.example,85-9346650,2024-10-13
+B-0151,Lumenor Medical Associates Company,3460 East Mill Parkway Suite 190,Glenmont,NY,82099-9879,+1 404 555 0149,orders@lumenor.example,99-0399394,2024-09-25
+B-0152,fernwood dental products co.,8525 N Tamarack Ave Ste 320,Jadehaven,NY,66243-9760,281-555-0194,orders@fernwood.example,,2023-12-16
+B-0153,Acme Dental Mfg Corp.,3115 Hawthorn Dr,Kettleport,IL,51883,+1 835 555 0150,orders@acme.example,,2023-09-20
+B-0154,jasperton hearing international incorporated,7595 Sycamore Ln,Amberport,GA,19171-0374,(298) 555-0127,,95-9430947,2025-02-16
+B-0155,Nettlefield  Medical  Distribution  Inc.,4826 N Ridge St,Duskford,IL,96292,4495550115,,23-7457237,2025-05-17
+B-0156,"Redfern Veterinary Lab and Supply, Inc.",4349 Maple Rd,Hazelvale,CA,51022-9127,+1 282 555 0165,orders@redfern.example,,2024-04-18
+B-0157,Lumenor Optical Lab and Supply LLC,2392 E Aspen Dr,Ivorymont,MN,87250,(616) 555-0139,,,2024-01-02
+B-0158,Jasperton Wellenss Manufacturing Corp.,2519 N Hickory Pkwy,Frostport,TX,98267-7246,+1 793 555 0105,,99-9580246,2023-04-16
+B-0159,Foxglove  Optical  and  Sons,5195 North Elm Street Suite 290,Hazelport,TX,47951-4485,988-555-0137,,,2025-09-20
+B-0160,Goldcrest Wellness Manufacturtng Company,5190 South Hawthorn Highway Suite 40,Duskport,TX,11971,597-555-0177,orders@goldcrest.example,57-2681436,2025-11-19
+B-0161,Maplecrest Orthodontic Services LLC,5443 North Maple Road Suite 340,Jadehaven,CO,74236,652-555-0133,orders@moonridge.example,25-3192282,2025-09-21
+B-0162,"Harborview Dental Partners, Inc.",7927 E Mill Ln,Emberhaven,CA,53096-1438,3205550164,orders@harborview.example,,2025-01-01
+B-0163,Driftwood Wellness Lab & Supply Co.,3158 E Magnolia Dr,Jadebrook,GA,92594-8697,(000) 000-0000,,,2024-06-11
+B-0164,Vantor Hearing Lab & Supply Ltd.,8152 S Summit Ct,Frostmont,OH,84717-2243,+1 423 555 0119,,,2023-12-14
+B-0165,Ashgrove Optical Products LLC,5061 Hickory Dr Ste 260,Frostport,WA,25526-0689,476.555.0167,,24-2195362,2025-09-19
+B-0166,"Redfern Surgical Solutions, Incorporated",7207 West Mill Lane,Ambermont,NY,23797,(216) 555-0172,,13-3532902,2025-12-23
+B-0167,Vantor Orthodontic Partners,5763 W Beacon Ave,Hazelvale,CA,83673,828-555-0141,orders@vantor.example,61-0770588,2025-08-22
+B-0168,Fernwood  Imaging  Solutions  Inc.,4075 N Willow Ave Ste 380,Hazelvale,WA,26465,3875550142,orders@fernwood.example,86-5225588,2024-11-16
+B-0169,Driftwood Optical Associates Co.,3619 East Elm Road,Hazelmont,CO,93122-6477,(568) 555-0195,orders@quarrystone.example,86-7779114,2023-02-08
+B-0170,"Orchrdine Orthodontic Services, Incorporated",5511 South Quartz Road,Ivorymont,PA,51526,6585550169,,,2025-03-16
+B-0171,Harborview Imaging Products Co.,4020 E Sycamore Ln Ste 390,Birchmont,MN,63971-7988,827.555.0118,,54-5118966,2024-11-02
+B-0172,Zenith Surgical Supply Co.,1436 Prairie Blvd,Frostmont,PA,50888,6985550176,orders@zenith.example,,2025-09-14
+B-0173,OAKHOLLOW HEARING PARTNERS CO.,1092 S Market St Ste 360,Hazelford,WA,77599-4643,(414) 555-0134,orders@oakhollow.example,,2023-11-09
+B-0174,Larkspur Veterinary Distribution Co.,8828 W Summit St,Jadevale,WA,10589,+1 598 555 0148,orders@larkspur.example,33-8098528,2023-01-07
+B-0175,Fernwood Orthodontic Associates LLC,4473 Spruce Avenue,Duskford,GA,67097-1358,9005550116,,91-1361754,2024-12-22
+B-0176,Hollowmere Wellness Services,5264 N Alder Ave,Glenhaven,OH,41868,+1 577 555 0192,,57-5201399,2024-02-27
+B-0177,"Nettlefield Clinical Partners, Inc.",4927 S Chestnut Blvd,Copperford,PA,56551,7415550106,orders@nettlefield.example,,2023-01-01
+B-0178,JASPERTON OPTICAL SERVICES LLC,9821 North Lake Highway,Hazelmont,CA,77889-2217,+1 462 555 0174,orders@jasperton.example,,2025-09-15
+B-0179,Ashgrove Optical Solutions Corp.,6139 S Orchard Ln,Copperport,WA,27868,804-555-0138,,15-9898971,2024-04-09
+B-0180,Umberly Veterinary Svcs Company,4373 S Willow Rd,Kettlevale,CA,42979-6936,555-0000,orders@umberly.example,,2023-03-24
+B-0181,"TIDEWATER DENTAL SOLUTIONS, INCORPORATED",1121 North Poplar Parkway,Ivoryvale,GA,39512-8124,9585550137,,,2023-09-10
+B-0182,LUMENOR HEARING AND SONS,8567 East Magnolia Parkway,Lanternmont,OH,56696,740.555.0106,orders@lumenor.example,,2025-01-13
+B-0183,Goldcrest  Medical  Services  Company,3852 West Mill Road Suite 270,Duskhaven,CO,50644-5449,532-555-0131,,,2023-10-02
+B-0184,Harborview Clinical and Sons LLC,5609 Hawthorn Parkway,Duskmont,GA,34621-6025,5255550130,,76-7977772,2024-04-11
+B-0185,vantor medical products llc,162 South Sycamore Drive Suite 80,Kettlehaven,GA,51541-1122,+1 601 555 0128,orders@vantor.example,,2024-10-17
+B-0186,"Umberly Medical Intl, Inc.",762 E Elm Ln,Kettlemont,GA,30649,282-555-0188,orders@umberly.example,,2025-01-23
+B-0187,Fernwood Hearing Manufacturing Company,6221 Maple Avenue,Frostmont,IL,81396,+1 313 555 0161,orders@fernwood.example,66-5036370,2023-08-04
+B-0188,Nettlefield Imaging Distribution Co.,6857 North Tamarack Court,Duskbrook,CO,11777,258.555.0154,orders@nettlefield.example,10-4204542,2025-09-27
+B-0189,FERNWOOD ORTHODONTIC AND SONS CORP.,3542 Willow Dr,Frostvale,PA,16072-3338,4455550178,,,2024-05-01
+B-0190,Brightwater Hrauing Distribution,2926 North Sycamore Boulevard,Frostvale,CA,25321,957-555-0196,orders@brightwater.example,,2023-03-08
+B-0191,Silverline Wellness Assoc Ltd.,469 N Mill Hwy,Copperford,WA,38336-4502,555-0000,,,2024-08-27
+B-0192,Ashgrove Clinical Assoc Ltd.,3086 E Prairie Rd,Hazelmont,OH,83445,(916) 555-0145,,,2023-12-23
+B-0193,Bluefin Orthodontic Products Company,9128 South Meadow Street,Ambervale,IL,98479,+1 316 555 0137,,32-0544608,2025-10-10
+B-0194,Indigo Medicl Manufacturing Ltd.,455 N Market Hwy Ste 170,Embermont,TX,75945,666.555.0147,orders@indigo.example,71-6726741,2024-07-17
+B-0195,Juniper Imaging Products LLC,1547 N Magnolia Ave Ste 300,Kettlehaven,CO,12562-1887,759.555.0105,,75-5848904,2025-03-07
+B-0196,Tidewater Medical Associates Ltd.,8607 Ridge Dr,Glenport,NY,31436,+1 861 555 0192,orders@tidewater.example,61-4178138,2024-11-16
+B-0197,"Brightwater Imaging Group, Incorporated",4135 North Harbor Highway,Lanternvale,IL,17839,+1 551 555 0134,,,2024-10-02
+B-0198,Silverline Medical International,5499 East Hickory Court,Birchvale,CO,15770-8670,4565550127,,44-1705299,2024-10-14
+B-0199,"Northwind Vetertnary Associates, Inc.",4504 East Tamarack Lane,Emberbrook,MN,21197,273-555-0161,orders@northwind.example,,2025-01-24
+B-0200,Quarrystone Surgical Mfg Company,1298 W Maple Hwy,Glenmont,PA,35861,555-0000,orders@quarrystone.example,,2024-04-06
+B-0201,Lumenor  Clinical  Supply  Company,5554 South Prairie Parkway,Lanternbrook,PA,18573-6687,4925550199,,17-5815809,2023-10-04
+B-0202,Brightwater Surgical Partners Co.,5360 Poplar Highway,Emberhaven,PA,86264,563.555.0142,,22-9912080,2025-08-10
+B-0203,Larkspur Imaging International Co.,6305 Elm Hwy,Ivorymont,IL,42019,(404) 555-0127,orders@larkspur.example,,2023-01-11
+B-0204,ACME SURGICAL DISTRIBUTION INCORPORATED,6142 W Chestnut Dr,Duskport,GA,33384,360-555-0138,orders@acme.example,,2024-05-23
+B-0205,Orchardine Clinical Products Corp.,7294 North Beacon Lane,Glenport,CO,44579-7080,683.555.0174,orders@orchardine.example,97-1674905,2023-03-02
+B-0206,"Acme Dntnal Associates, Inc.",5266 Beacon Avenue,Jademont,GA,13922,(394) 555-0141,orders@acme.example,,2023-12-08
+B-0207,Brightwater Surgical Group LLC,3781 Tamarack Boulevard,Lanternvale,OH,76708,+1 915 555 0180,,45-1270738,2023-02-13
+B-0208,Kingsbrook Veterinary Associates LLC,2924 East Valley Lane,Lanternhaven,GA,88073-4899,+1 371 555 0153,,,2025-09-01
+B-0209,driftwood dental group corp.,1271 W Valley Hwy,Frostport,NY,24953-8834,767-555-0100,orders@driftwood.example,,2023-08-08
+B-0210,"Fernwood Optical Inernational, Incorporated",4953 East Ridge Drive Suite 330,Kettlemont,MN,62154,399.555.0121,,,2025-06-13
+B-0211,Ironleaf Medical Solutions LLC,8198 E Birch Ln,Frostford,CA,30390-1168,(237) 555-0142,,,2023-01-11
+B-0212,Bluefin Imniing Products Company,9773 N Valley Pkwy,Copperford,CA,78913-8799,+1 319 555 0198,,,2024-04-14
+B-0213,Vantor Wellness Supply Company,5166 N Cedar Ct,Emberbrook,IL,55020-4027,940-555-0179,,,2025-05-27
+B-0214,Zenith Dental Mfg Corp.,1672 Cedar Hwy,Jadeport,OH,61270-9733,(846) 555-0143,,,2025-05-21
+B-0215,jasperton clinical products llc,9004 Lake Highway Suite 390,Birchport,WA,11916,(827) 555-0146,orders@jasperton.example,72-9955937,2025-07-23
+B-0216,Dovetail Wellness Associates,1179 S Meadow Ave Ste 40,Duskport,NY,93721-8205,(810) 555-0156,orders@quarrystone.example,16-3318978,2023-04-16
+B-0217,Ironelaf Hearing and Sons Ltd.,5568 South Maple Road,Kettlebrook,TX,80409,577.555.0171,,,2024-03-13
+B-0218,"Harborview Hearing Solutions, Incorporated",4176 Orchard Parkway,Jadehaven,CO,48401,545-555-0185,orders@harborview.example,66-8993316,2023-09-03
+B-0219,Cobalt Optical Solutions Ltd.,5452 N Poplar Ln,Ivoryhaven,IL,71000,+1 848 555 0186,orders@cobalt.example,24-2579059,2024-04-14
+B-0220,Dovetail Wellness Products LLC,3624 South Willow Street,Emberbrook,GA,97263-4229,(761) 555-0177,orders@elmstone.example,81-3434989,2025-01-02
+B-0221,LUMENOR WELLNESS DISTRIBUTION INC.,4705 West Quartz Drive,Glenhaven,CA,34943,2945550196,orders@lumenor.example,52-6538797,2023-03-16
+B-0222,Larkspur Veterinary International,6775 Oak Lane,Amberford,TX,50782,808-555-0159,,66-9227269,2023-12-21
+B-0223,Fernwood Hearing Group Ltd.,592 Quartz St,Kettleford,WA,48119,+1 819 555 0177,,98-7767136,2024-12-27
+B-0224,"Lumenor Orthodontic Solutions, Incorporated",9245 N Elm Ct,Frostport,NY,64343,+1 689 555 0128,,76-6496179,2024-04-14
+B-0225,Umberly Imaging Products Ltd.,9505 E Sycamore Ct Ste 210,Hazelmont,MN,24855-0470,768.555.0172,orders@umberly.example,,2024-10-21
+B-0226,Jasperton Optical Group Corp.,4284 East Harbor Street,Hazelford,GA,57955-6248,312-555-0137,,64-1830297,2024-01-08
+B-0227,Bluefin Dental Assoc Corp.,239 N Alder Ct,Amberford,MN,90395,(000) 000-0000,orders@bluefin.example,,2024-06-16
+B-0228,Yarrowfield Wellness Services Corp.,2269 North Tamarack Lane,Frostport,OH,33943-3356,716-555-0194,orders@yarrowfield.example,91-7890567,2024-10-02
+B-0229,Northiwnd Veterinary Partners LLC,3785 East Poplar Boulevard,Ambervale,OH,21162,+1 308 555 0122,orders@northwind.example,,2025-01-24
+B-0230,Elmstone Surgical Supply Company,1908 South Willow Boulevard,Embervale,NY,22166-8634,+1 696 555 0165,,,2025-12-04

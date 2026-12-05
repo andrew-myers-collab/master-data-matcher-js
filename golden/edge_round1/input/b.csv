@@ -1,0 +1,41 @@
+id,name,address1,city,state,postal,phone,email,tax_id,created
+K-0001,indigo hearing group,4696 S Spruce Pkwy,Copperbrook,NS,A3T 8Y2,929.555.0183,orders@indigo.example,,2025-08-23
+K-0002,Lumenor Veterinary Associates LLC,682 Harbor Dr,Duskmont,MB,K1Z 6P3,566.555.0158,orders@lumenor.example,,2024-02-13
+K-0003,cedarline wellness products,1713 N Hawthorn Hwy Ste 320,Copperbrook,AB,L1P 1L3,3945550122,orders@cedarline.example,,2025-05-11
+K-0004,ashgrove optical partners,1061 W Ridge Ln,Glenvale,MB,T5M 0M7,870-555-0113,orders@ashgrove.example,,2024-07-12
+K-0005,Elmstone Dental Lab and Supply,2706 North Willow Court Suite 230,Ambermont,AB,B9J 1Z6,972.555.0174,,,2024-10-26
+K-0006,granite hearing supply,4626 E Valley St Ste 40,Birchvale,AB,S4B 8L4,246-555-0115,,,2023-11-25
+K-0007,ACME HEARING GROUP,403 West Meadow Court,,NS,T6A 8N5,,,,2025-03-17
+K-0008,Juniper Surgical Distribution,5069 South Poplar Drive,Kettlemont,QC,R3J 4H2,(533) 555-0191,orders@juniper.example,,2023-03-07
+K-0009,OAKHOLLOW IMAGING PARTNERS,4295 North Elm Road,,BC,T1P 0N1,,,,2023-12-24
+K-0010,fernwood optical group,6030 S Aspen Rd,Jademont,AB,V1A 3K0,271-555-0162,orders@fernwood.example,,2023-06-12
+K-0011,Hollowmere Dental Solutions,6080 North Mill Street Suite 100,Ivoryhaven,AB,N1G 5G7,(204) 555-0113,orders@hollowmere.example,,2024-01-14
+K-0012,Jasperton Hearing and Sons LLC,7124 Magnolia St,Amberbrook,BC,E5S 3P0,326.555.0191,,,2024-04-06
+K-0013,OAKHOLLOW IMAGING AND SONS,7875 South Market Court Suite 320,,NS,V6V 1B5,,,,2023-03-07
+K-0014,Indigo Dental and Sons,6194 Cedar Dr Ste 70,Hazelbrook,AB,J3P 7Y9,+1 283 555 0115,orders@indigo.example,,2025-10-26
+K-0015,Pinecone Dental Manufacturing,1131 N Hickory Ln,Coppermont,MB,K9M 7C0,(613) 555-0114,,,2023-08-28
+K-0016,Dovetail Veterinary Manufacturing LLC,1804 Birch Ct,Embervale,NS,A5T 0H7,231.555.0164,orders@dovetail.example,,2023-10-05
+K-0017,bluefin surgical associates,2521 N Market Ln Ste 330,Frosthaven,MB,B9Z 1J1,5155550177,orders@bluefin.example,,2023-12-13
+K-0018,ACME MEDICAL SERVICES,4973 West Mill Street,,ON,K7K 0J4,,,,2023-10-16
+K-0019,Maplecrest Orthodontic Products,7364 South Elm Court,Birchbrook,MB,Y3S 6E3,271.555.0186,,,2025-11-09
+K-0020,Hollowmere Wellness Supply LLC,351 N Maple Dr,Emberbrook,MB,N4V 1N8,462.555.0103,orders@hollowmere.example,,2024-10-05
+K-0021,vantor orthodontic partners,2830 N Quartz Ct Ste 140,Duskvale,BC,A4J 0J3,(962) 555-0139,,,2023-12-25
+K-0022,Lumenor Wellness Group,7697 S Oak Ave,Copperport,QC,E2T 9Z0,6155550135,,,2025-08-12
+K-0023,EMBERLY MEDICAL ASSOCIATES,1036 West Elm Lane,,ON,Y8M 8G6,,,,2023-09-19
+K-0024,BLUEFIN IMAGING AND SONS,2894 West Hawthorn Street Suite 190,,QC,A7K 4V1,,,,2024-07-13
+K-0025,Northwind Wellness International LLC,4685 N Aspen Ln,Glenmont,ON,A6S 8Y9,612.555.0121,orders@northwind.example,,2023-07-09
+K-0026,Driftwood Imaging International,8143 Market Court Suite 190,Birchford,BC,A7L 2Y5,7315550194,orders@driftwood.example,,2024-02-12
+K-0027,Pinecone Optical Distribution LLC,6004 Aspen Ln Ste 200,Copperbrook,BC,M9C 7C7,(768) 555-0122,,,2023-08-28
+K-0028,Kestrel Medical Group LLC,7131 Chestnut Ct,Ivorybrook,BC,X8X 7C8,(807) 555-0182,orders@kestrel.example,,2025-02-28
+K-0029,IRONLEAF IMAGING LAB AND SUPPLY,4637 West Market Avenue,,ON,B4S 6Z5,,orders@ironleaf.example,,2023-12-09
+K-0030,Larkspur Dental Distribution LLC,2753 Market Blvd Ste 270,Glenport,BC,A3G 9J9,8045550156,orders@larkspur.example,,2025-11-13
+K-0031,Northwind Medical Manufacturing,3574 Magnolia Street,Amberport,AB,G4J 0S3,(716) 555-0182,,,2023-08-28
+K-0032,Jasperton Orthodontic Solutions LLC,4586 W Aspen Hwy,Coppervale,QC,J2G 5R8,351.555.0162,,,2024-05-13
+K-0033,Silverline Medical Supply LLC,7037 S Lake Dr,Duskmont,ON,T2L 3K3,(839) 555-0172,orders@silverline.example,,2023-10-26
+K-0034,larkspur imaging products,940 S Aspen Ct Ste 240,Hazelport,ON,T3T 1N0,+1 817 555 0148,,,2025-05-06
+K-0035,EMBERLY IMAGING SERVICES,4001 West Hickory Road,,ON,B4Z 7C2,,,,2025-03-15
+K-0036,Hollowmere Orthodontic Supply LLC,2201 S Hawthorn Ln Ste 250,Frostvale,AB,J0P 7C9,9485550102,,,2025-10-15
+K-0037,Orchardine Hearing and Sons LLC,7763 S Magnolia Rd,Lanternbrook,QC,X5B 3Z3,851.555.0189,orders@orchardine.example,,2023-03-26
+K-0038,DRIFTWOOD WELLNESS ASSOCIATES,3166 West Laurel Parkway,,BC,R7E 7P1,,,,2023-07-03
+K-0039,Bluefin Veterinary Manufacturing,5341 Meadow Highway,Glenvale,AB,X2W 9X9,9705550165,,,2023-10-14
+K-0040,ASHGROVE SURGICAL ASSOCIATES,8431 North Valley Avenue,,ON,X4Z 8H0,,orders@ashgrove.example,,2023-01-28

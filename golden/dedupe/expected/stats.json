@@ -1,0 +1,23 @@
+{
+  "auto": 18,
+  "blocks_skipped": 0,
+  "candidates": 441,
+  "clusters": 14,
+  "inputs": {
+    "a": "input/a.csv",
+    "b": ""
+  },
+  "kind": "customer",
+  "mode": "dedupe",
+  "n_a": 266,
+  "n_b": null,
+  "nonmatch": 423,
+  "reduction_ratio": 0.987488,
+  "review": 0,
+  "scored_pairs": 19,
+  "thresholds": {
+    "auto": 92.0,
+    "max_block_pairs": 5000,
+    "review": 75.0
+  }
+}

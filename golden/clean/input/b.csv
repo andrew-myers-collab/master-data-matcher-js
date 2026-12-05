@@ -1,0 +1,6 @@
+id,name,address1,city,state,postal,phone,email,tax_id,created
+CL-B1,ACME DISTRIBUTION,100 Main St,Exampleton,ZZ,12345,(555) 555-0101,,,2021-01-01
+CL-B2,Demo Supply Company,200 Oak Ave,Sampleville,ZZ,23456-0001,5555550102,,,2021-01-02
+CL-B3,Example Medical,300 Pine Rd,Testburg,ZZ,34567,555.555.0103,,,2021-01-03
+CL-B4,Placeholder Tools Corporation,400 Elm Dr,Mockford,ZZ,45678,555-555-0104,,,2021-01-04
+CL-B5,Unrelated Gadgets Inc,900 Cedar Court,Nowhere,YY,99999,555-555-0199,,,2021-01-05

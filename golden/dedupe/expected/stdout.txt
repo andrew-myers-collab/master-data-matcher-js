@@ -1,0 +1,6 @@
+mode dedupe, kind customer: A=266 rows
+candidates 441, reduction ratio 0.9875, blocks skipped 0
+AUTO 18, REVIEW 0, NONMATCH 423, clusters 14
+wrote scored_pairs.csv, matches.csv, review_queue.csv, merge_plan.csv, stats.json to out
+dedupe groups found 14 of 14, false merges 0
+auto precision 1.0000, recall (AUTO+REVIEW) 1.0000, review rate 0.0000

@@ -1,0 +1,29 @@
+{
+  "auto": 29,
+  "blocks_skipped": 0,
+  "candidates": 47,
+  "clusters": 29,
+  "inputs": {
+    "a": "input/a.csv",
+    "b": "input/b.csv"
+  },
+  "kind": "customer",
+  "mode": "two-list",
+  "n_a": 40,
+  "n_b": 40,
+  "nonmatch": 17,
+  "options": {
+    "allow_shared_ids": true,
+    "blank_city": "exclude",
+    "country": "ca",
+    "dotted_suffix": true
+  },
+  "reduction_ratio": 0.970625,
+  "review": 1,
+  "scored_pairs": 30,
+  "thresholds": {
+    "auto": 92.0,
+    "max_block_pairs": 5000,
+    "review": 75.0
+  }
+}

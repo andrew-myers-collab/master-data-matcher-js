@@ -1,0 +1,41 @@
+id,name,address1,city,state,postal,phone,email,tax_id,created
+K-0001,Zenith Veterinary and Sons,914 W Magnolia St,Jadebrook,AB,N5C 8P1,4575550182,orders@zenith.example,,2018-12-23
+K-0002,Fernwood Hearing Manufacturing,8180 Laurel Pkwy,Birchmont,AB,B1E 8N2,+1 397 555 0190,orders@fernwood.example,,2022-07-14
+K-0003,"Jasperton Orthodontic Solutions, L.L.C.",4586 West Aspen Highway,Coppervale,QC,J2G 5R8,351-555-0162,,,2020-01-19
+K-0004,"Orchardine Hearing and Sons, L.L.C.",7763 South Magnolia Road,Lanternbrook,QC,X5B 3Z3,(851) 555-0189,orders@orchardine.example,,2018-07-21
+K-0005,Bluefin Imaging and Sons,2894 Hawthorn Drive Suite 190,,QC,A7K 4V1,(409) 555-0141,,,2018-12-10
+K-0006,Driftwood Wellness Associates,3166 East Laurel Road,,BC,R7E 7P1,(385) 555-0119,,,2018-08-17
+K-0007,Cedarline Surgical Lab and Supply,2096 W Elm Pkwy,Coppervale,MB,N5Z 7H3,5265550161,orders@cedarline.example,,2018-03-21
+K-0008,Ashgrove Optical Partners Inc.,1061 West Ridge Lane,Glenvale,MB,T5M 0M7,(870) 555-0113,orders@ashgrove.example,,2019-09-20
+K-0009,Acme Hearing Group,403 Meadow Avenue,,NS,T6A 8N5,612-555-0145,,,2022-04-05
+K-0010,"Kestrel Medical Group, L.L.C.",7131 Chestnut Court,Ivorybrook,BC,X8X 7C8,807.555.0182,orders@kestrel.example,,2019-12-02
+K-0011,Acme Medical Services,4973 Mill Lane,,ON,K7K 0J4,616.555.0160,,,2020-12-27
+K-0012,"Northwind Wellness International, L.L.C.",4685 North Aspen Lane,Glenmont,ON,A6S 8Y9,612.555.0121,orders@northwind.example,,2021-01-14
+K-0013,Vantor Orthodontic Partners Inc.,2830 North Quartz Court Suite 140,Duskvale,BC,A4J 0J3,(962) 555-0139,,,2020-02-02
+K-0014,Emberly Imaging Services,4001 Hickory Drive,,ON,B4Z 7C2,+1 973 555 0195,,,2020-08-17
+K-0015,Bluefin Surgical Associates Inc.,2521 North Market Lane Suite 330,Frosthaven,MB,B9Z 1J1,515.555.0177,orders@bluefin.example,,2020-05-02
+K-0016,Fernwood Optical Group Inc.,6030 South Aspen Road,Jademont,AB,V1A 3K0,+1 271 555 0162,orders@fernwood.example,,2021-12-07
+K-0017,Foxglove Dental Manufacturing,4356 W Maple St Ste 60,Birchport,BC,P4E 4Z0,7815550100,orders@foxglove.example,,2022-08-05
+K-0018,Zenith Surgical Manufacturing,2461 Beacon Rd,Birchhaven,ON,J8C 7S8,+1 314 555 0190,,,2020-05-23
+K-0019,"Hollowmere Wellness Supply, L.L.C.",351 North Maple Drive,Emberbrook,MB,N4V 1N8,4625550103,orders@hollowmere.example,,2018-08-19
+K-0020,Juniper Hearing Lab and Supply,4525 South Elm Road,Lanternford,AB,J7A 2P1,+1 774 555 0198,,,2021-01-12
+K-0021,"Silverline Medical Supply, L.L.C.",7037 South Lake Drive,Duskmont,ON,T2L 3K3,(839) 555-0172,orders@silverline.example,,2022-03-14
+K-0022,"Jasperton Hearing and Sons, L.L.C.",7124 Magnolia Street,Amberbrook,BC,E5S 3P0,3265550191,,,2020-01-24
+K-0023,Cedarline Wellness Products Inc.,1713 North Hawthorn Highway Suite 320,Copperbrook,AB,L1P 1L3,+1 394 555 0122,orders@cedarline.example,,2020-08-28
+K-0024,Ironleaf Imaging Lab and Supply,4637 Market Lane,,ON,B4S 6Z5,(345) 555-0165,orders@ironleaf.example,,2019-09-09
+K-0025,Harborview Veterinary Services,521 W Prairie St,Ambervale,BC,A9J 6S2,(520) 555-0137,,,2021-03-20
+K-0026,Oakhollow Imaging and Sons,7875 Market Lane Suite 320,,NS,V6V 1B5,648.555.0171,,,2022-11-16
+K-0027,Moonridge Clinical and Sons,8701 North Tamarack Parkway,Ivorymont,NS,N3L 4M5,344.555.0172,,,2020-01-18
+K-0028,"Pinecone Optical Distribution, L.L.C.",6004 Aspen Lane Suite 200,Copperbrook,BC,M9C 7C7,768.555.0122,,,2020-03-04
+K-0029,"Lumenor Veterinary Associates, L.L.C.",682 Harbor Drive,Duskmont,MB,K1Z 6P3,(566) 555-0158,orders@lumenor.example,,2020-04-16
+K-0030,Larkspur Imaging Products Inc.,940 South Aspen Court Suite 240,Hazelport,ON,T3T 1N0,817-555-0148,,,2022-02-17
+K-0031,Granite Hearing Supply Inc.,4626 East Valley Street Suite 40,Birchvale,AB,S4B 8L4,(246) 555-0115,,,2018-09-07
+K-0032,Oakhollow Imaging Partners,4295 Elm Lane,,BC,T1P 0N1,(220) 555-0111,,,2019-09-05
+K-0033,Juniper Veterinary Products,4468 South Alder Lane,Frosthaven,AB,A3B 7V4,658.555.0101,orders@juniper.example,,2018-06-12
+K-0034,"Dovetail Veterinary Manufacturing, L.L.C.",1804 Birch Court,Embervale,NS,A5T 0H7,(231) 555-0164,orders@dovetail.example,,2020-01-09
+K-0035,"Larkspur Dental Distribution, L.L.C.",2753 Market Boulevard Suite 270,Glenport,BC,A3G 9J9,8045550156,orders@larkspur.example,,2021-09-12
+K-0036,Willowby Orthodontic Distribution,252 Willow Court,Glenport,NS,P2G 7A7,678.555.0143,,,2022-05-22
+K-0037,Ashgrove Surgical Associates,8431 Valley Street,,ON,X4Z 8H0,(936) 555-0146,orders@ashgrove.example,,2019-03-27
+K-0038,"Hollowmere Orthodontic Supply, L.L.C.",2201 South Hawthorn Lane Suite 250,Frostvale,AB,J0P 7C9,(948) 555-0102,,,2019-11-25
+K-0039,Emberly Medical Associates,1036 Elm Court,,ON,Y8M 8G6,504.555.0166,,,2019-10-01
+K-0040,Indigo Hearing Group Inc.,4696 South Spruce Parkway,Copperbrook,NS,A3T 8Y2,+1 929 555 0183,orders@indigo.example,,2020-06-22

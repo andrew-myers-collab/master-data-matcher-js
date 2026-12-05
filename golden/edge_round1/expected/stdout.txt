@@ -1,0 +1,5 @@
+mode two-list, kind customer: A=40 rows, B=40 rows
+candidates 47, reduction ratio 0.9706, blocks skipped 0
+AUTO 29, REVIEW 1, NONMATCH 17, clusters 29
+wrote scored_pairs.csv, matches.csv, review_queue.csv, merge_plan.csv, stats.json to out
+auto precision 1.0000, recall (AUTO+REVIEW) 1.0000, review rate 0.0333
